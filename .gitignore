@@ -1,0 +1,31 @@
+# Build folders
+build/
+install/
+log/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ROS / Gazebo logs
+*.log
+*.bag
+*.db3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.swp
+*~
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Large generated random map, optional
+# 如果你想保留最新 random sdf，就把下一行註解掉
+gazebo_ws/official_gazebo_only/random_map/robot_Automation_random.sdf

@@ -1,0 +1,20 @@
+#check ros2 version
+echo $ROS_DISTRO
+
+#install gazebo
+sudo apt install ros-humble-ros-gz
+
+#launch gazebo
+ign gazebo empty.sdf
+
+#command robot to run
+ign topic -t "/cmd_vel" -m ignition.msgs.Twist -p "linear: {x: 0.5}, angular: {z: 0.05}"
+
+#get the imu data
+ign topic -e -t /imu
+
+#listen to the /wall/touched topic
+ign topic -e -t /wall/touched
+
+#listen topic
+ign topic -l
