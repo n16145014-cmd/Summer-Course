@@ -21,3 +21,16 @@ ign topic -l
 ign topic -e -t /lidar
 ign topic -e -t /cmd_vel
 ign topic -e -t /wall/touched
+
+
+cd ~/Desktop/summer_course/gazebo_ws/official_gazebo_only
+
+ign gazebo -r random_map/robot_Automation_random.sdf
+
+cd ~/Desktop/summer_course/gazebo_ws/official_gazebo_only/build
+
+./lidar_node
+
+cd ~/Desktop/summer_course/gazebo_ws/official_gazebo_only
+
+ros2 launch /home/lai/Desktop/summer_course/gazebo_ws/official_gazebo_only/random_avoidance.launch.py
